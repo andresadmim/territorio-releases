@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
-  "url": "https://github.com/andresadmim/territorio-releases/releases/download/v1.1.1/TerritorioSetup-1.1.1.zip",
-  "notas": "Permite exportar en PDF los mapas de los territorios seleccionados, con un territorio por hoja (A4 horizontal) y el mapa SVG en calidad vectorial."
+  "version": "1.2.0",
+  "url": "https://github.com/andresadmim/territorio-releases/releases/download/v1.2.0/TerritorioSetup-1.2.0.zip",
+  "notas": "En Programa Semanal, nuevo PDF de mapas: exporta los territorios de la semana en curso que selecciones, con un territorio por hoja y el mapa SVG en calidad vectorial."
 }
