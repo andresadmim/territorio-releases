@@ -1,5 +1,5 @@
 {
-  "version": "1.2.1",
-  "url": "https://github.com/andresadmim/territorio-releases/releases/download/v1.2.1/TerritorioSetup-1.2.1.zip",
-  "notas": "El instalador ya no incluye el modulo personal Negocio (Taller MDF): solo trae la app de territorios. Ademas el PDF de mapas de la semana queda disponible."
+  "version": "1.2.0",
+  "url": "https://github.com/andresadmim/territorio-releases/releases/download/v1.2.0/TerritorioSetup-1.2.0.zip",
+  "notas": "Editor visual de manzanas y anotaciones (calles y textos con rotacion libre), tarjeta en blanco, exportacion PNG/PDF y creacion de territorios nuevos desde el Mapa General."
 }
