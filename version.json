@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/andresadmim/territorio-releases/releases/download/v1.2.0/TerritorioSetup-1.2.0.zip",
-  "notas": "En Programa Semanal, nuevo PDF de mapas: exporta los territorios de la semana en curso que selecciones, con un territorio por hoja y el mapa SVG en calidad vectorial."
+  "version": "1.2.1",
+  "url": "https://github.com/andresadmim/territorio-releases/releases/download/v1.2.1/TerritorioSetup-1.2.1.zip",
+  "notas": "El instalador ya no incluye el modulo personal Negocio (Taller MDF): solo trae la app de territorios. Ademas el PDF de mapas de la semana queda disponible."
 }
